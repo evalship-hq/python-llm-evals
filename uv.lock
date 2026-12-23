@@ -623,10 +623,10 @@ wheels = [
 
 [[package]]
 name = "tinyeval-cli"
-version = "0.11.0"
+version = "0.13.0"
 source = { registry = "https://pypi.org/simple" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ed/fd/134191d96ba84a1bf612e03c81214438484dba9f0b2efb129dffd0a6cfc9/tinyeval_cli-0.11.0-py3-none-any.whl", hash = "sha256:3fd1ecfdab55cd2d6ce8b6e7f3d8b5f22ba2889b88858be76feb8f8f7abf78ed", size = 19886, upload-time = "2026-11-11T10:24:14.222Z" },
+    { url = "https://files.pythonhosted.org/packages/dc/2f/436b82d5b1bacc92cbbd1b6ee57a239247f9db79262dff16e5ec22b2ff27/tinyeval_cli-0.13.0-py3-none-any.whl", hash = "sha256:a93593c0cc20738d030ee2a0155721206b7c7dcdc601bc604bfc9d3fcccae7d1", size = 22095, upload-time = "2026-12-19T16:32:37.734Z" },
 ]
 
 [[package]]
